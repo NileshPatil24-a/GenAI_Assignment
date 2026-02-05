@@ -31,9 +31,13 @@ http://localhost:8501
 
 
 ## Environment Variables Required
-GOOGLE_API_KEY=AIzaSyAEFGZVtjTghKnRLrTYonrJjN1xnjlpCvI
-OPENWEATHER_API_KEY=8dabaf51257502cf8e40d899070f7955
-GITHUB_TOKEN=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
+GOOGLE_API_KEY – Required to access Gemini LLM
+
+OPENWEATHER_API_KEY – Required for weather data
+
+GITHUB_TOKEN – Optional, used to avoid GitHub API rate limits
+
+
 
 ## Architecture Explanation (Agents + Tools)
 User
